@@ -1,0 +1,10 @@
+{
+  "id": "moni-market-radar",
+  "name": "Moni Market Radar",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Live Polymarket whale signals, UMA Oracle disputes, CrossArb Poly vs Kalshi spreads, 7-venue perp funding arbs, and Pendle x Morpho yields in Markdown notes",
+  "author": "adityawirawan002",
+  "authorUrl": "https://monis.dpdns.org",
+  "isDesktopOnly": false
+}

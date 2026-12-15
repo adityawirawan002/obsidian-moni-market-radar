@@ -1,0 +1,15 @@
+{
+  "name": "obsidian-moni-market-radar",
+  "version": "1.0.0",
+  "description": "Zero-dependency Moni Market Radar plugin for Markdown research notes",
+  "main": "main.js",
+  "license": "MIT",
+  "author": "adityawirawan002",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adityawirawan002/obsidian-moni-market-radar.git"
+  },
+  "scripts": {
+    "test": "node --test test/plugin.test.js"
+  }
+}
